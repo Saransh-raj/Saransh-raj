@@ -11,7 +11,7 @@
 🎓 B.Tech CSE Student | Future Software Developer  
 🚀 Building my journey in Tech step by step  
 🧠 Exploring: Web Development + AI/ML  
-🏗️ Founder of **Teckoro** – A Digital Skills Learning Startup  
+ 
 
 ---
 
